@@ -41,4 +41,4 @@ A comprehensive C# Windows Forms (WinForms) desktop application suite combining 
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YahyaNa-Dev/C-Sharp-Mini-Projects.git](https://github.com/YahyaNa-Dev/C-Sharp-Mini-Projects.git)
+   git clone [https://github.com/YahyaNa-Dev/C-Sharp-Mini-Projects.git](https://github.com/yahya-234063/C-Sharp-Mini-Projects.git)
