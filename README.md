@@ -26,7 +26,6 @@ A comprehensive C# Windows Forms (WinForms) desktop application suite combining 
 | Text Editor | Text Encryption |
 | :---: | :---: |
 | ![Text Editor](screenshots/text-editor.png) | ![Text Encryption](screenshots/text-encryption.png) |
-
 ## 💻 Tech Stack
 
 * **Language:** C#
