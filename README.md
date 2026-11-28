@@ -15,17 +15,22 @@ A comprehensive C# Windows Forms (WinForms) desktop application suite combining 
 
 ## 📸 Project Screenshots
 
+
 | Home Dashboard | XO Game |
 | :---: | :---: |
 | ![Home Dashboard](screenshots/home.png) | ![XO Game](screenshots/xo-game.png) |
 
 | Rock Paper Scissors | Repeated Numbers Game |
 | :---: | :---: |
-| ![Rock Paper Scissors](screenshots/rock-paper-scissors.png) | ![Repeated Numbers](screenshots/screenshots/repeatednumbergame.png) |
+| ![Rock Paper Scissors](screenshots/rock-paper-scissors.png) | ![Repeated Numbers](screenshots/repeatednumbergame.png) |
 
 | Text Editor | Text Encryption |
 | :---: | :---: |
 | ![Text Editor](screenshots/text-editor.png) | ![Text Encryption](screenshots/text-encryption.png) |
+
+| Math & Number Tools | |
+| :---: | :---: |
+| ![Math Tools](screenshots/math-tools.png) | |
 ## 💻 Tech Stack
 
 * **Language:** C#
