@@ -17,15 +17,15 @@ A comprehensive C# Windows Forms (WinForms) desktop application suite combining 
 
 | Home Dashboard | XO Game |
 | :---: | :---: |
-| ![Home Dashboard](https://raw.githubusercontent.com/yahya-234063/C-Sharp-Mini-Projects/main/C-Sharp-Mini-Projects/screenshots/home.png) | ![XO Game](https://raw.githubusercontent.com/yahya-234063/C-Sharp-Mini-Projects/main/C-Sharp-Mini-Projects/screenshots/xo-game.png) |
+| ![Home Dashboard](screenshots/home.png) | ![XO Game](screenshots/xo-game.png) |
 
 | Rock Paper Scissors | Repeated Numbers Game |
 | :---: | :---: |
-| ![Rock Paper Scissors](https://raw.githubusercontent.com/yahya-234063/C-Sharp-Mini-Projects/main/C-Sharp-Mini-Projects/screenshots/rock-paper-scissors.png) | ![Repeated Numbers](https://raw.githubusercontent.com/yahya-234063/C-Sharp-Mini-Projects/main/C-Sharp-Mini-Projects/screenshots/repeatednumbergame.png) |
+| ![Rock Paper Scissors](screenshots/rock-paper-scissors.png) | ![Repeated Numbers](screenshots/screenshots/repeatednumbergame.png) |
 
 | Text Editor | Text Encryption |
 | :---: | :---: |
-| ![Text Editor](https://raw.githubusercontent.com/yahya-234063/C-Sharp-Mini-Projects/main/C-Sharp-Mini-Projects/screenshots/text-editor.png) | ![Text Encryption](https://raw.githubusercontent.com/yahya-234063/C-Sharp-Mini-Projects/main/C-Sharp-Mini-Projects/screenshots/text-encryption.png) |
+| ![Text Editor](screenshots/text-editor.png) | ![Text Encryption](screenshots/text-encryption.png) |
 
 ## 💻 Tech Stack
 
