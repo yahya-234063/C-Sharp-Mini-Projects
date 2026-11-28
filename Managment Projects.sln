@@ -3,8 +3,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.10.12201.205 stable
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NewFolder1", "NewFolder1", "{E097FD3F-6B35-4828-9343-EE593ACC4CEC}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Managment Projects", "C-Sharp-Mini-Projects\Managment Projects.csproj", "{2E9B2BB3-1084-4855-90A0-14F7D60D734A}"
 EndProject
 Global
@@ -20,5 +18,8 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AEB0CC89-7475-46BC-86E0-06CF02F11504}
 	EndGlobalSection
 EndGlobal
